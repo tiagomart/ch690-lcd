@@ -1,0 +1,137 @@
+{
+  "Name": "Pixel",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "pixel-v.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 115.4,
+      "Size": 176,
+      "Color": "#FFFFFF",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 294.1,
+      "Size": 28,
+      "Color": "#FFE9B0",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 770,
+      "Width": 504,
+      "Size": 96,
+      "Color": "#160B33",
+      "Opacity": 0.88,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "X": 66,
+      "Y": 786.1,
+      "Size": 28,
+      "Color": "#35E08A",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Text": "P1 CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 534,
+      "Y": 783.6,
+      "Size": 34,
+      "Color": "#FFFFFF",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Bar",
+      "X": 66,
+      "Y": 828,
+      "Width": 468,
+      "Size": 22,
+      "Color": "#35E08A",
+      "Maximum": 100,
+      "Metric": "CpuTemperature"
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 884,
+      "Width": 504,
+      "Size": 96,
+      "Color": "#160B33",
+      "Opacity": 0.88,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "X": 66,
+      "Y": 900.1,
+      "Size": 28,
+      "Color": "#FF9A6B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Text": "P2 GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 534,
+      "Y": 897.6,
+      "Size": 34,
+      "Color": "#FFFFFF",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Bar",
+      "X": 66,
+      "Y": 942,
+      "Width": 468,
+      "Size": 22,
+      "Color": "#FF9A6B",
+      "Maximum": 100,
+      "Metric": "GpuTemperature"
+    }
+  ]
+}

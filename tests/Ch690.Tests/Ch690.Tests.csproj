@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Ch690.Protocol\Ch690.Protocol.csproj" />
+    <ProjectReference Include="..\..\src\Ch690.Imaging\Ch690.Imaging.csproj" />
+    <ProjectReference Include="..\..\src\Ch690.Simulator\Ch690.Simulator.csproj" />
+    <ProjectReference Include="..\..\src\Ch690.Simulator.App\Ch690.Simulator.App.csproj" />
+    <ProjectReference Include="..\..\src\Ch690.App\Ch690.App.csproj" />
+    <ProjectReference Include="..\..\src\Ch690.SensorReader\Ch690.SensorReader.csproj" />
+    <ProjectReference Include="..\..\src\Ch690.Usb\Ch690.Usb.csproj" />
+    <ProjectReference Include="..\..\src\Ch690.Video\Ch690.Video.csproj" />
+    <None Include="assets\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>

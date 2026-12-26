@@ -1,0 +1,217 @@
+{
+  "Name": "Painel",
+  "Orientation": "Vertical",
+  "Background": {
+    "Color": "#0B111A"
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 60,
+      "Size": 190,
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 290,
+      "Size": 34,
+      "Color": "#D5DEE8",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 60,
+      "Y": 420,
+      "Width": 6,
+      "Size": 226,
+      "Color": "#2DD4BF",
+      "Opacity": 1,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "Text": "CPU",
+      "X": 88,
+      "Y": 411,
+      "Size": 34,
+      "Weight": "Bold",
+      "Color": "#2DD4BF"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "CpuTemperature",
+      "X": 88,
+      "Y": 475,
+      "Size": 108,
+      "Weight": "Bold",
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "Text": "Temperatura",
+      "X": 88,
+      "Y": 616,
+      "Size": 26,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Text",
+      "Text": "Uso",
+      "X": 323,
+      "Y": 412,
+      "Size": 22,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "CpuLoad",
+      "Maximum": 100,
+      "X": 323,
+      "Y": 433,
+      "Size": 40,
+      "Weight": "Bold"
+    },
+    {
+      "Kind": "Text",
+      "Text": "Frequência",
+      "X": 323,
+      "Y": 494,
+      "Size": 22,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "CpuClock",
+      "Maximum": 6,
+      "X": 323,
+      "Y": 515,
+      "Size": 40,
+      "Weight": "Bold"
+    },
+    {
+      "Kind": "Text",
+      "Text": "Consumo",
+      "X": 323,
+      "Y": 576,
+      "Size": 22,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "CpuPower",
+      "Maximum": 150,
+      "X": 323,
+      "Y": 597,
+      "Size": 40,
+      "Weight": "Bold"
+    },
+    {
+      "Kind": "Box",
+      "X": 60,
+      "Y": 720,
+      "Width": 6,
+      "Size": 226,
+      "Color": "#2DD4BF",
+      "Opacity": 1,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "Text": "GPU",
+      "X": 88,
+      "Y": 711,
+      "Size": 34,
+      "Weight": "Bold",
+      "Color": "#2DD4BF"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "GpuTemperature",
+      "X": 88,
+      "Y": 775,
+      "Size": 108,
+      "Weight": "Bold",
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "Text": "Temperatura",
+      "X": 88,
+      "Y": 916,
+      "Size": 26,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Text",
+      "Text": "Uso",
+      "X": 323,
+      "Y": 712,
+      "Size": 22,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "GpuLoad",
+      "Maximum": 100,
+      "X": 323,
+      "Y": 733,
+      "Size": 40,
+      "Weight": "Bold"
+    },
+    {
+      "Kind": "Text",
+      "Text": "Frequência",
+      "X": 323,
+      "Y": 794,
+      "Size": 22,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "GpuClock",
+      "Maximum": 3,
+      "X": 323,
+      "Y": 815,
+      "Size": 40,
+      "Weight": "Bold"
+    },
+    {
+      "Kind": "Text",
+      "Text": "Consumo",
+      "X": 323,
+      "Y": 876,
+      "Size": 22,
+      "Color": "#D5DEE8"
+    },
+    {
+      "Kind": "Value",
+      "Metric": "GpuPower",
+      "Maximum": 400,
+      "X": 323,
+      "Y": 897,
+      "Size": 40,
+      "Weight": "Bold"
+    }
+  ]
+}

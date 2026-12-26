@@ -1,0 +1,13 @@
+AUDCLNT_STREAMFLAGS_AUTOCONVERTPCM
+AUDCLNT_STREAMFLAGS_LOOPBACK
+AUDCLNT_STREAMFLAGS_SRC_DEFAULT_QUALITY
+IAudioCaptureClient
+IAudioClient
+IAudioEndpointVolume
+IAudioEndpointVolumeCallback
+IAudioMeterInformation
+IMMDeviceEnumerator
+IMMNotificationClient
+MMDeviceEnumerator
+WAVEFORMATEX
+_AUDCLNT_BUFFERFLAGS

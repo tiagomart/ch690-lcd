@@ -1,0 +1,248 @@
+{
+  "Name": "Circuito",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "circuito-v.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 56,
+      "Width": 504,
+      "Size": 220,
+      "Color": "#021218",
+      "Opacity": 0.82,
+      "CornerRadius": 18
+    },
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 88.7,
+      "Size": 136,
+      "Color": "#EFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 228.9,
+      "Size": 27,
+      "Color": "#7FE9F5",
+      "Font": "Bahnschrift",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 306,
+      "Width": 504,
+      "Size": 154,
+      "Color": "#021218",
+      "Opacity": 0.82,
+      "CornerRadius": 14
+    },
+    {
+      "Kind": "Text",
+      "X": 68,
+      "Y": 327.2,
+      "Size": 20,
+      "Color": "#8FC9D2",
+      "Font": "Bahnschrift",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 532,
+      "Y": 323.1,
+      "Size": 34,
+      "Color": "#EFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Graph",
+      "X": 62,
+      "Y": 368,
+      "Width": 476,
+      "Size": 78,
+      "Color": "#3CF0FF",
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ],
+      "Maximum": 100,
+      "Metric": "CpuTemperature"
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 476,
+      "Width": 504,
+      "Size": 154,
+      "Color": "#021218",
+      "Opacity": 0.82,
+      "CornerRadius": 14
+    },
+    {
+      "Kind": "Text",
+      "X": 68,
+      "Y": 497.2,
+      "Size": 20,
+      "Color": "#8FC9D2",
+      "Font": "Bahnschrift",
+      "Alignment": "Left",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 532,
+      "Y": 493.1,
+      "Size": 34,
+      "Color": "#EFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Graph",
+      "X": 62,
+      "Y": 538,
+      "Width": 476,
+      "Size": 78,
+      "Color": "#78FFBE",
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ],
+      "Maximum": 100,
+      "Metric": "GpuTemperature"
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 646,
+      "Width": 504,
+      "Size": 154,
+      "Color": "#021218",
+      "Opacity": 0.82,
+      "CornerRadius": 14
+    },
+    {
+      "Kind": "Text",
+      "X": 68,
+      "Y": 667.2,
+      "Size": 20,
+      "Color": "#8FC9D2",
+      "Font": "Bahnschrift",
+      "Alignment": "Left",
+      "Text": "Uso da CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 532,
+      "Y": 663.1,
+      "Size": 34,
+      "Color": "#EFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Graph",
+      "X": 62,
+      "Y": 708,
+      "Width": 476,
+      "Size": 78,
+      "Color": "#3CF0FF",
+      "Maximum": 100,
+      "Metric": "CpuLoad"
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 816,
+      "Width": 504,
+      "Size": 154,
+      "Color": "#021218",
+      "Opacity": 0.82,
+      "CornerRadius": 14
+    },
+    {
+      "Kind": "Text",
+      "X": 68,
+      "Y": 837.2,
+      "Size": 20,
+      "Color": "#8FC9D2",
+      "Font": "Bahnschrift",
+      "Alignment": "Left",
+      "Text": "Uso da GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 532,
+      "Y": 833.1,
+      "Size": 34,
+      "Color": "#EFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Graph",
+      "X": 62,
+      "Y": 878,
+      "Width": 476,
+      "Size": 78,
+      "Color": "#78FFBE",
+      "Maximum": 100,
+      "Metric": "GpuLoad"
+    }
+  ]
+}

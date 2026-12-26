@@ -1,0 +1,228 @@
+<Window x:Class="Ch690.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Ch690.App"
+        Title="CH690 LCD" Icon="icon.ico"
+        Width="1280" Height="760" MinWidth="1040" MinHeight="620"
+        WindowStartupLocation="CenterScreen" PreviewKeyDown="OnShortcut">
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="230" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="290" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Border x:Name="OfficialSoftwareWarning" Grid.ColumnSpan="3" Background="#FFC93C" CornerRadius="6" Padding="16,12"
+                Margin="0,0,0,18" Visibility="Collapsed">
+            <TextBlock Text="{x:Static local:Messages.OfficialSoftwareOpen}" Foreground="#1B1B1B" FontWeight="SemiBold"
+                       TextWrapping="Wrap" AutomationProperties.LiveSetting="Assertive" />
+        </Border>
+
+        <!-- Layouts and display -->
+        <DockPanel Grid.Row="1" Margin="0,0,20,0">
+            <TextBlock DockPanel.Dock="Top" Text="Layouts" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10" />
+            <StackPanel DockPanel.Dock="Bottom" Margin="0,20,0,0">
+                <TextBlock Text="Tela" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10" />
+                <DockPanel>
+                    <TextBlock x:Name="BrightnessText" DockPanel.Dock="Right" />
+                    <TextBlock Text="Brilho" />
+                </DockPanel>
+                <Slider x:Name="BrightnessSlider" Maximum="100" IsSnapToTickEnabled="True" TickFrequency="1"
+                        AutomationProperties.Name="Brilho" ValueChanged="OnBrightnessChanged" />
+                <CheckBox x:Name="FlippedCheck" Content="Virar a tela 180°" Margin="0,8,0,0" Click="OnFlippedClicked" />
+                <CheckBox x:Name="VolumeCheck" Content="Mostrar o volume ao mudar" Click="OnShowsVolumeClicked" />
+                <CheckBox x:Name="StartupCheck" Content="Iniciar com o Windows" Click="OnStartupClicked" />
+                <Button Content="Trocar de layout sozinho…" HorizontalAlignment="Stretch" Margin="0,8,0,0" Click="OnProgramRulesClicked" />
+            </StackPanel>
+            <StackPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+                <Button Content="Novo layout…" HorizontalAlignment="Stretch" Click="OnNewLayoutClicked" />
+                <UniformGrid Columns="2" Margin="0,6,0,0">
+                    <Button Content="Duplicar" HorizontalAlignment="Stretch" Margin="0,0,3,0" Click="OnDuplicateLayoutClicked" />
+                    <Button x:Name="DeleteLayoutButton" Content="Excluir" HorizontalAlignment="Stretch" Margin="3,0,0,0"
+                            Click="OnDeleteLayoutClicked" />
+                </UniformGrid>
+            </StackPanel>
+            <ListBox x:Name="LayoutList" DisplayMemberPath="Name" AutomationProperties.Name="Layouts"
+                     SelectionChanged="OnLayoutSelected" />
+        </DockPanel>
+
+        <!-- Preview -->
+        <DockPanel Grid.Row="1" Grid.Column="1">
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,14">
+                <Button x:Name="RedoButton" DockPanel.Dock="Right" Content="Refazer" Margin="6,0,0,0" ToolTip="Ctrl+Y"
+                        Click="OnRedoClicked" />
+                <Button x:Name="UndoButton" DockPanel.Dock="Right" Content="Desfazer" ToolTip="Ctrl+Z" Click="OnUndoClicked" />
+                <Button x:Name="AddButton" Content="Adicionar elemento" HorizontalAlignment="Left" Click="OnAddClicked" />
+            </DockPanel>
+            <Viewbox>
+                <Border Background="Black">
+                    <Grid>
+                        <Image x:Name="Preview" Stretch="Fill"
+                               AutomationProperties.Name="Imagem na tela" />
+                        <local:EditorSurface x:Name="Surface" AutomationProperties.Name="Área de edição"
+                                             AllowDrop="True" DragOver="OnDragOverPreview" Drop="OnImagesDropped" />
+                    </Grid>
+                </Border>
+            </Viewbox>
+        </DockPanel>
+
+        <!-- Properties -->
+        <ScrollViewer Grid.Row="1" Grid.Column="2" Margin="20,0,0,0" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="0,0,14,0">
+                <TextBlock Text="Editar" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10" />
+                <ComboBox x:Name="SelectionBox" DisplayMemberPath="Name" HorizontalAlignment="Stretch"
+                          AutomationProperties.Name="O que editar" SelectionChanged="OnSelectionChosen" />
+
+                <StackPanel x:Name="BackgroundPanel" Margin="0,16,0,0">
+                    <TextBlock Text="Nome do layout" />
+                    <TextBox x:Name="NameBox" Margin="0,4,0,14" MaxLength="60" AutomationProperties.Name="Nome do layout"
+                             TextChanged="OnBackgroundPropertyChanged" LostKeyboardFocus="OnNameLeft" />
+                    <TextBlock Text="Fundo" />
+                    <TextBlock x:Name="BackgroundName" TextTrimming="CharacterEllipsis" Opacity="0.7" Margin="0,2,0,6" />
+                    <UniformGrid Columns="2" Margin="0,0,0,14">
+                        <Button x:Name="ChooseButton" Content="Escolher…" HorizontalAlignment="Stretch" Margin="0,0,3,0"
+                                Click="OnChooseBackgroundClicked" />
+                        <Button x:Name="RemoveBackgroundButton" Content="Remover" HorizontalAlignment="Stretch" Margin="3,0,0,0"
+                                Click="OnRemoveBackgroundClicked" />
+                    </UniformGrid>
+                    <StackPanel x:Name="PicturePanel">
+                        <TextBlock Text="Encaixe" />
+                        <ComboBox x:Name="FitBox" HorizontalAlignment="Stretch" Margin="0,4,0,14"
+                                  AutomationProperties.Name="Encaixe do fundo" SelectionChanged="OnBackgroundPropertyChanged">
+                            <ComboBoxItem Content="Preencher a tela" />
+                            <ComboBoxItem Content="Mostrar inteiro" />
+                        </ComboBox>
+                        <TextBlock x:Name="ZoomText" />
+                        <Slider x:Name="ZoomSlider" Minimum="1" Maximum="4" LargeChange="0.1" SmallChange="0.02" Margin="0,0,0,6"
+                                AutomationProperties.Name="Zoom do fundo" ValueChanged="OnBackgroundPropertyChanged" />
+                        <TextBlock Text="Arraste o fundo na prévia para escolher a parte que aparece." TextWrapping="Wrap"
+                                   Opacity="0.7" Margin="0,0,0,14" />
+                        <TextBlock x:Name="DarknessText" />
+                        <Slider x:Name="DarknessSlider" Maximum="100" LargeChange="10" SmallChange="1" Margin="0,0,0,8"
+                                AutomationProperties.Name="Escurecer o fundo" ValueChanged="OnBackgroundPropertyChanged" />
+                    </StackPanel>
+                    <Button x:Name="BackgroundColorButton" HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                            Click="OnBackgroundColorClicked" />
+                </StackPanel>
+
+                <StackPanel x:Name="ElementPanel" Margin="0,16,0,0">
+                    <StackPanel x:Name="TextPanel">
+                        <TextBlock Text="Texto" />
+                        <TextBox x:Name="TextBox" Margin="0,4,0,14" MaxLength="200" AutomationProperties.Name="Texto"
+                                 TextChanged="OnElementPropertyChanged" />
+                    </StackPanel>
+                    <StackPanel x:Name="MetricPanel">
+                        <TextBlock Text="Métrica" />
+                        <ComboBox x:Name="MetricBox" HorizontalAlignment="Stretch" Margin="0,4,0,14"
+                                  AutomationProperties.Name="Métrica" SelectionChanged="OnMetricChosen" />
+                        <UniformGrid x:Name="RangePanel" Columns="2" Margin="0,0,0,14">
+                            <StackPanel Margin="0,0,3,0">
+                                <TextBlock x:Name="MinimumText" />
+                                <local:NumberBox x:Name="MinimumBox" Margin="0,4,0,0" AutomationProperties.Name="Mínimo" />
+                            </StackPanel>
+                            <StackPanel Margin="3,0,0,0">
+                                <TextBlock x:Name="MaximumText" />
+                                <local:NumberBox x:Name="MaximumBox" Margin="0,4,0,0" AutomationProperties.Name="Máximo" />
+                            </StackPanel>
+                        </UniformGrid>
+                    </StackPanel>
+                    <StackPanel x:Name="SoundPanel">
+                        <TextBlock Text="Estilo" />
+                        <ComboBox x:Name="SoundStyleBox" HorizontalAlignment="Stretch" Margin="0,4,0,14"
+                                  AutomationProperties.Name="Estilo" SelectionChanged="OnSoundStyleChosen" />
+                    </StackPanel>
+                    <StackPanel x:Name="FontPanel">
+                        <TextBlock Text="Fonte" />
+                        <ComboBox x:Name="FontBox" HorizontalAlignment="Stretch" Margin="0,4,0,8" AutomationProperties.Name="Fonte"
+                                  SelectionChanged="OnElementPropertyChanged" />
+                        <ComboBox x:Name="WeightBox" HorizontalAlignment="Stretch" Margin="0,0,0,14"
+                                  AutomationProperties.Name="Peso da fonte" SelectionChanged="OnElementPropertyChanged">
+                            <ComboBoxItem Content="Fina" />
+                            <ComboBoxItem Content="Normal" />
+                            <ComboBoxItem Content="Seminegrito" />
+                            <ComboBoxItem Content="Negrito" />
+                        </ComboBox>
+                    </StackPanel>
+                    <TextBlock x:Name="SizeText" />
+                    <Slider x:Name="SizeSlider" Minimum="4" Maximum="600" IsSnapToTickEnabled="True" TickFrequency="1" Margin="0,0,0,8"
+                            AutomationProperties.Name="Tamanho" ValueChanged="OnElementPropertyChanged" />
+                    <StackPanel x:Name="WidthPanel">
+                        <TextBlock x:Name="WidthText" />
+                        <Slider x:Name="WidthSlider" Minimum="4" Maximum="1024" IsSnapToTickEnabled="True" TickFrequency="1"
+                                Margin="0,0,0,8" AutomationProperties.Name="Largura" ValueChanged="OnElementPropertyChanged" />
+                    </StackPanel>
+                    <StackPanel x:Name="RotationPanel">
+                        <TextBlock x:Name="RotationText" />
+                        <Slider x:Name="RotationSlider" Minimum="-180" Maximum="180" IsSnapToTickEnabled="True" TickFrequency="1"
+                                Margin="0,0,0,8" AutomationProperties.Name="Girar" ValueChanged="OnElementPropertyChanged" />
+                    </StackPanel>
+                    <StackPanel x:Name="ThicknessPanel">
+                        <TextBlock x:Name="ThicknessText" />
+                        <Slider x:Name="ThicknessSlider" Minimum="1" Maximum="150" IsSnapToTickEnabled="True" TickFrequency="1"
+                                Margin="0,0,0,8" AutomationProperties.Name="Espessura" ValueChanged="OnElementPropertyChanged" />
+                    </StackPanel>
+                    <StackPanel x:Name="CornerPanel">
+                        <TextBlock x:Name="CornerText" />
+                        <Slider x:Name="CornerSlider" Maximum="300" IsSnapToTickEnabled="True" TickFrequency="1" Margin="0,0,0,8"
+                                AutomationProperties.Name="Cantos arredondados" ValueChanged="OnElementPropertyChanged" />
+                    </StackPanel>
+                    <Button x:Name="ColorButton" HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                            Margin="0,0,0,14" Click="OnElementColorClicked" />
+                    <Button x:Name="EndColorButton" HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                            Margin="0,-8,0,14" Click="OnElementEndColorClicked" />
+                    <StackPanel x:Name="ColorStepPanel" Margin="0,0,0,14">
+                        <TextBlock x:Name="StepsText" Margin="0,0,0,4" />
+                        <local:ColorStepList x:Name="StepList" />
+                        <Button Content="Adicionar faixa de cor" HorizontalAlignment="Stretch" Click="OnAddColorStepClicked" />
+                        <CheckBox x:Name="GradualCheck" Content="Transição gradual" Margin="0,4,0,0"
+                                  Click="OnElementPropertyChanged" />
+                    </StackPanel>
+                    <TextBlock x:Name="OpacityText" />
+                    <Slider x:Name="OpacitySlider" Maximum="100" IsSnapToTickEnabled="True" TickFrequency="1" Margin="0,0,0,8"
+                            AutomationProperties.Name="Opacidade" ValueChanged="OnElementPropertyChanged" />
+                    <StackPanel x:Name="AlignmentPanel">
+                        <TextBlock Text="Texto cresce para" />
+                        <ComboBox x:Name="AlignmentBox" HorizontalAlignment="Stretch" Margin="0,4,0,14"
+                                  AutomationProperties.Name="Texto cresce para" SelectionChanged="OnAlignmentChosen">
+                            <ComboBoxItem Content="A direita" />
+                            <ComboBoxItem Content="Os dois lados" />
+                            <ComboBoxItem Content="A esquerda" />
+                        </ComboBox>
+                    </StackPanel>
+                    <TextBlock Text="Mover na tela para" Margin="0,0,0,4" />
+                    <UniformGrid x:Name="HorizontalPlaces" Columns="3">
+                        <Button Content="Esquerda" HorizontalAlignment="Stretch" Margin="0,0,2,4" Click="OnPlaceClicked" />
+                        <Button Content="Centro" HorizontalAlignment="Stretch" Margin="2,0,2,4" Click="OnPlaceClicked" />
+                        <Button Content="Direita" HorizontalAlignment="Stretch" Margin="2,0,0,4" Click="OnPlaceClicked" />
+                    </UniformGrid>
+                    <UniformGrid x:Name="VerticalPlaces" Columns="3" Margin="0,0,0,18">
+                        <Button Content="Topo" HorizontalAlignment="Stretch" Margin="0,0,2,0" Click="OnPlaceClicked" />
+                        <Button Content="Meio" HorizontalAlignment="Stretch" Margin="2,0,2,0" Click="OnPlaceClicked" />
+                        <Button Content="Base" HorizontalAlignment="Stretch" Margin="2,0,0,0" Click="OnPlaceClicked" />
+                    </UniformGrid>
+                    <UniformGrid Columns="2">
+                        <Button Content="Para a frente" HorizontalAlignment="Stretch" Margin="0,0,3,6" Click="OnToFrontClicked" />
+                        <Button Content="Para trás" HorizontalAlignment="Stretch" Margin="3,0,0,6" Click="OnToBackClicked" />
+                        <Button Content="Duplicar" HorizontalAlignment="Stretch" Margin="0,0,3,0" ToolTip="Ctrl+D"
+                                Click="OnDuplicateElementClicked" />
+                        <Button Content="Remover" HorizontalAlignment="Stretch" Margin="3,0,0,0" ToolTip="Delete"
+                                Click="OnRemoveElementClicked" />
+                    </UniformGrid>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Status -->
+        <DockPanel Grid.Row="2" Grid.ColumnSpan="3" Margin="0,16,0,0">
+            <Button x:Name="ReconnectButton" DockPanel.Dock="Right" Content="Reconectar" Margin="12,0,0,0"
+                    Click="OnReconnectClicked" />
+            <TextBlock x:Name="Status" TextWrapping="Wrap" VerticalAlignment="Center"
+                       AutomationProperties.LiveSetting="Polite" />
+        </DockPanel>
+    </Grid>
+</Window>

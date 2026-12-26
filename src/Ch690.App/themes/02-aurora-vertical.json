@@ -1,0 +1,120 @@
+{
+  "Name": "Aurora",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "aurora-v.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 76.7,
+      "Size": 210,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 351.6,
+      "Size": 32,
+      "Color": "#D8FFF0",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Text",
+      "X": 300,
+      "Y": 688.4,
+      "Size": 31,
+      "Color": "#7DFFCB",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Center",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 226,
+      "Y": 718.1,
+      "Size": 78,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 374,
+      "Y": 718.1,
+      "Size": 78,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 300,
+      "Y": 848.4,
+      "Size": 31,
+      "Color": "#7DFFCB",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Center",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 226,
+      "Y": 878.1,
+      "Size": 78,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 374,
+      "Y": 878.1,
+      "Size": 78,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    }
+  ]
+}

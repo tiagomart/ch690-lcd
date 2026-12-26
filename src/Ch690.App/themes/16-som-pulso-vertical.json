@@ -1,0 +1,134 @@
+{
+  "Name": "Pulso",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "pulso-v.jpg",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Sound",
+      "SoundStyle": "Circle",
+      "X": 300,
+      "Y": 275.0,
+      "Size": 570,
+      "Color": "#FF8A3D",
+      "EndColor": "#FF3E8E",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "MusicCover",
+      "X": 300,
+      "Y": 382.0,
+      "Size": 356,
+      "CornerRadius": 178.0,
+      "Alignment": "Center",
+      "Color": "#FFFFFF"
+    },
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 7.9,
+      "Size": 170,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 211.5,
+      "Size": 28,
+      "Color": "#E7C5CF",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "MusicTitle",
+      "X": 300,
+      "Y": 863.7,
+      "Size": 36,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "MusicArtist",
+      "X": 300,
+      "Y": 911.7,
+      "Size": 27,
+      "Color": "#E7C5CF",
+      "Font": "Segoe UI",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "Text",
+      "X": 40,
+      "Y": 963.9,
+      "Size": 22,
+      "Color": "#E7C5CF",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 94,
+      "Y": 953.7,
+      "Size": 36,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 506,
+      "Y": 953.7,
+      "Size": 36,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "X": 560,
+      "Y": 963.9,
+      "Size": 22,
+      "Color": "#E7C5CF",
+      "Font": "Segoe UI",
+      "Alignment": "Right",
+      "Text": "GPU"
+    }
+  ]
+}

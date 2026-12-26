@@ -1,0 +1,316 @@
+{
+  "Name": "Chuva digital",
+  "Orientation": "Horizontal",
+  "Background": {
+    "Path": "chuva-h.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 48,
+      "Width": 928,
+      "Size": 504,
+      "Color": "#00120A",
+      "Opacity": 0.6,
+      "CornerRadius": 14
+    },
+    {
+      "Kind": "Time",
+      "X": 84,
+      "Y": 78.4,
+      "Size": 150,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Left"
+    },
+    {
+      "Kind": "Date",
+      "X": 88,
+      "Y": 233.3,
+      "Size": 30,
+      "Color": "#9CFFC4",
+      "Font": "Consolas",
+      "Alignment": "Left"
+    },
+    {
+      "Kind": "Text",
+      "X": 88,
+      "Y": 310.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "cpu.temp"
+    },
+    {
+      "Kind": "Value",
+      "X": 488,
+      "Y": 308.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#F4FF5C"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Bar",
+      "X": 88,
+      "Y": 344,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 100,
+      "Metric": "CpuTemperature"
+    },
+    {
+      "Kind": "Text",
+      "X": 88,
+      "Y": 372.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "cpu.uso"
+    },
+    {
+      "Kind": "Value",
+      "X": 488,
+      "Y": 370.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Bar",
+      "X": 88,
+      "Y": 406,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 100,
+      "Metric": "CpuLoad"
+    },
+    {
+      "Kind": "Text",
+      "X": 88,
+      "Y": 434.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "cpu.clock"
+    },
+    {
+      "Kind": "Value",
+      "X": 488,
+      "Y": 432.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "CpuClock",
+      "Maximum": 6
+    },
+    {
+      "Kind": "Bar",
+      "X": 88,
+      "Y": 468,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 6,
+      "Metric": "CpuClock"
+    },
+    {
+      "Kind": "Text",
+      "X": 88,
+      "Y": 496.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "cpu.watts"
+    },
+    {
+      "Kind": "Value",
+      "X": 488,
+      "Y": 494.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "CpuPower",
+      "Maximum": 150
+    },
+    {
+      "Kind": "Bar",
+      "X": 88,
+      "Y": 530,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 150,
+      "Metric": "CpuPower"
+    },
+    {
+      "Kind": "Text",
+      "X": 536,
+      "Y": 310.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "gpu.temp"
+    },
+    {
+      "Kind": "Value",
+      "X": 936,
+      "Y": 308.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#F4FF5C"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Bar",
+      "X": 536,
+      "Y": 344,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 100,
+      "Metric": "GpuTemperature"
+    },
+    {
+      "Kind": "Text",
+      "X": 536,
+      "Y": 372.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "gpu.uso"
+    },
+    {
+      "Kind": "Value",
+      "X": 936,
+      "Y": 370.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Bar",
+      "X": 536,
+      "Y": 406,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 100,
+      "Metric": "GpuLoad"
+    },
+    {
+      "Kind": "Text",
+      "X": 536,
+      "Y": 434.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "gpu.clock"
+    },
+    {
+      "Kind": "Value",
+      "X": 936,
+      "Y": 432.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuClock",
+      "Maximum": 3
+    },
+    {
+      "Kind": "Bar",
+      "X": 536,
+      "Y": 468,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 3,
+      "Metric": "GpuClock"
+    },
+    {
+      "Kind": "Text",
+      "X": 536,
+      "Y": 496.1,
+      "Size": 28,
+      "Color": "#1FBF63",
+      "Font": "Consolas",
+      "Alignment": "Left",
+      "Text": "gpu.watts"
+    },
+    {
+      "Kind": "Value",
+      "X": 936,
+      "Y": 494.4,
+      "Size": 32,
+      "Color": "#3DFF8B",
+      "Font": "Consolas",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuPower",
+      "Maximum": 400
+    },
+    {
+      "Kind": "Bar",
+      "X": 536,
+      "Y": 530,
+      "Width": 400,
+      "Size": 6,
+      "Color": "#3DFF8B",
+      "Maximum": 400,
+      "Metric": "GpuPower"
+    }
+  ]
+}

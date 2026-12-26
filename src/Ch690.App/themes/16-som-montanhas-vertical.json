@@ -1,0 +1,126 @@
+{
+  "Name": "Montanhas",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "montanhas-v.jpg",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Sound",
+      "SoundStyle": "Mountains",
+      "X": 300,
+      "Y": 470,
+      "Width": 592,
+      "Size": 548,
+      "Color": "#5EEAD4",
+      "EndColor": "#5B8CFF",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 61.3,
+      "Size": 190,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 290.1,
+      "Size": 30,
+      "Color": "#BCD2F2",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "MusicTitle",
+      "X": 300,
+      "Y": 355.2,
+      "Size": 34,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "MusicArtist",
+      "X": 300,
+      "Y": 400.8,
+      "Size": 25,
+      "Color": "#BCD2F2",
+      "Font": "Segoe UI",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "Text",
+      "X": 40,
+      "Y": 34.7,
+      "Size": 21,
+      "Color": "#BCD2F2",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 91,
+      "Y": 25.2,
+      "Size": 34,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 509,
+      "Y": 25.2,
+      "Size": 34,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "X": 560,
+      "Y": 34.7,
+      "Size": 21,
+      "Color": "#BCD2F2",
+      "Font": "Segoe UI",
+      "Alignment": "Right",
+      "Text": "GPU"
+    }
+  ]
+}

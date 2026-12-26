@@ -1,0 +1,104 @@
+{
+  "Name": "Minimalista",
+  "Orientation": "Vertical",
+  "Background": {
+    "Color": "#0D0E11"
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 147.5,
+      "Size": 250,
+      "Color": "#F4F4F5",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 475.2,
+      "Size": 34,
+      "Color": "#8E9099",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 200,
+      "Y": 580,
+      "Width": 200,
+      "Size": 2,
+      "Color": "#34363D",
+      "Opacity": 1,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "X": 286,
+      "Y": 658.1,
+      "Size": 30,
+      "Color": "#8E9099",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Right",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 314,
+      "Y": 646.4,
+      "Size": 46,
+      "Color": "#F4F4F5",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "X": 286,
+      "Y": 748.1,
+      "Size": 30,
+      "Color": "#8E9099",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Right",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 314,
+      "Y": 736.4,
+      "Size": 46,
+      "Color": "#F4F4F5",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Left",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    }
+  ]
+}

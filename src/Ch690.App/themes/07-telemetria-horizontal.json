@@ -1,0 +1,230 @@
+{
+  "Name": "Telemetria",
+  "Orientation": "Horizontal",
+  "Background": {
+    "Path": "telemetria-h.png",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 512,
+      "Y": 38.5,
+      "Size": 140,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 512,
+      "Y": 183.7,
+      "Size": 28,
+      "Color": "#B9BDC6",
+      "Font": "Bahnschrift",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 26,
+      "Y": 240,
+      "Width": 320,
+      "Size": 320,
+      "Color": "#0B0B0D",
+      "Opacity": 0.85,
+      "CornerRadius": 160.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 26,
+      "Y": 240,
+      "Size": 320,
+      "Color": "#F2F3F5",
+      "Thickness": 29,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFB020"
+        },
+        {
+          "From": 85,
+          "Color": "#FF2E3F"
+        }
+      ],
+      "Maximum": 100,
+      "Metric": "CpuTemperature"
+    },
+    {
+      "Kind": "Text",
+      "X": 186,
+      "Y": 309.2,
+      "Size": 32,
+      "Color": "#FF2E3F",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 186,
+      "Y": 357.9,
+      "Size": 96,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 186,
+      "Y": 464.1,
+      "Size": 29,
+      "Color": "#B9BDC6",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Metric": "CpuClock",
+      "Maximum": 6
+    },
+    {
+      "Kind": "Box",
+      "X": 678,
+      "Y": 240,
+      "Width": 320,
+      "Size": 320,
+      "Color": "#0B0B0D",
+      "Opacity": 0.85,
+      "CornerRadius": 160.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 678,
+      "Y": 240,
+      "Size": 320,
+      "Color": "#F2F3F5",
+      "Thickness": 29,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFB020"
+        },
+        {
+          "From": 85,
+          "Color": "#FF2E3F"
+        }
+      ],
+      "Maximum": 100,
+      "Metric": "GpuTemperature"
+    },
+    {
+      "Kind": "Text",
+      "X": 838,
+      "Y": 309.2,
+      "Size": 32,
+      "Color": "#FF2E3F",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 838,
+      "Y": 357.9,
+      "Size": 96,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 838,
+      "Y": 464.1,
+      "Size": 29,
+      "Color": "#B9BDC6",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Metric": "GpuClock",
+      "Maximum": 3
+    },
+    {
+      "Kind": "Box",
+      "X": 372,
+      "Y": 270,
+      "Width": 280,
+      "Size": 270,
+      "Color": "#0B0B0D",
+      "Opacity": 0.85,
+      "CornerRadius": 16
+    },
+    {
+      "Kind": "Text",
+      "X": 384,
+      "Y": 282.1,
+      "Size": 18,
+      "Color": "#F2F3F5",
+      "Font": "Bahnschrift",
+      "Alignment": "Left",
+      "Text": "CPU °"
+    },
+    {
+      "Kind": "Text",
+      "X": 640,
+      "Y": 282.1,
+      "Size": 18,
+      "Color": "#FF2E3F",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Text": "GPU °"
+    },
+    {
+      "Kind": "Graph",
+      "X": 372,
+      "Y": 304,
+      "Width": 280,
+      "Size": 236,
+      "Color": "#F2F3F5",
+      "Minimum": 20,
+      "Maximum": 100,
+      "Metric": "CpuTemperature"
+    },
+    {
+      "Kind": "Graph",
+      "X": 372,
+      "Y": 304,
+      "Width": 280,
+      "Size": 236,
+      "Color": "#FF2E3F",
+      "Minimum": 20,
+      "Maximum": 100,
+      "Metric": "GpuTemperature"
+    }
+  ]
+}

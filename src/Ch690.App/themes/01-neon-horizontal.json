@@ -1,0 +1,219 @@
+{
+  "Name": "Neon",
+  "Orientation": "Horizontal",
+  "Background": {
+    "Path": "neon-h.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 512,
+      "Y": 50.7,
+      "Size": 176,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 512,
+      "Y": 222.1,
+      "Size": 27,
+      "Color": "#4A0D52",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 34,
+      "Y": 350,
+      "Width": 210,
+      "Size": 210,
+      "Color": "#12052B",
+      "Opacity": 0.72,
+      "CornerRadius": 105.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 34,
+      "Y": 350,
+      "Size": 210,
+      "Color": "#22E6FF",
+      "Thickness": 18,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ],
+      "Maximum": 100,
+      "Metric": "CpuTemperature"
+    },
+    {
+      "Kind": "Value",
+      "X": 139,
+      "Y": 416.8,
+      "Size": 63,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "CpuTemperature",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 139,
+      "Y": 490.7,
+      "Size": 24,
+      "Color": "#22E6FF",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Box",
+      "X": 283,
+      "Y": 350,
+      "Width": 210,
+      "Size": 210,
+      "Color": "#12052B",
+      "Opacity": 0.72,
+      "CornerRadius": 105.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 283,
+      "Y": 350,
+      "Size": 210,
+      "Color": "#22E6FF",
+      "Thickness": 18,
+      "Maximum": 100,
+      "Metric": "CpuLoad"
+    },
+    {
+      "Kind": "Value",
+      "X": 388,
+      "Y": 416.8,
+      "Size": 63,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 388,
+      "Y": 490.7,
+      "Size": 24,
+      "Color": "#22E6FF",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Text": "USO CPU"
+    },
+    {
+      "Kind": "Box",
+      "X": 531,
+      "Y": 350,
+      "Width": 210,
+      "Size": 210,
+      "Color": "#12052B",
+      "Opacity": 0.72,
+      "CornerRadius": 105.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 531,
+      "Y": 350,
+      "Size": 210,
+      "Color": "#FF6AD5",
+      "Thickness": 18,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ],
+      "Maximum": 100,
+      "Metric": "GpuTemperature"
+    },
+    {
+      "Kind": "Value",
+      "X": 636,
+      "Y": 416.8,
+      "Size": 63,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "GpuTemperature",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 636,
+      "Y": 490.7,
+      "Size": 24,
+      "Color": "#FF6AD5",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Box",
+      "X": 780,
+      "Y": 350,
+      "Width": 210,
+      "Size": 210,
+      "Color": "#12052B",
+      "Opacity": 0.72,
+      "CornerRadius": 105.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 780,
+      "Y": 350,
+      "Size": 210,
+      "Color": "#FF6AD5",
+      "Thickness": 18,
+      "Maximum": 100,
+      "Metric": "GpuLoad"
+    },
+    {
+      "Kind": "Value",
+      "X": 885,
+      "Y": 416.8,
+      "Size": 63,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 885,
+      "Y": 490.7,
+      "Size": 24,
+      "Color": "#FF6AD5",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Text": "USO GPU"
+    }
+  ]
+}

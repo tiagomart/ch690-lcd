@@ -1,0 +1,61 @@
+{
+  "Name": "Música",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "nebulosa.jpg",
+    "Color": "#0B111A",
+    "Darkness": 0.55
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 70,
+      "Size": 190,
+      "Alignment": "Center",
+      "Font": "Segoe UI",
+      "Color": "#FFFFFF",
+      "Weight": "Light"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 325,
+      "Size": 32,
+      "Alignment": "Center",
+      "Font": "Segoe UI",
+      "Color": "#D9CCFF"
+    },
+    {
+      "Kind": "MusicCover",
+      "X": 300,
+      "Y": 450,
+      "Size": 330,
+      "Alignment": "Center",
+      "Font": "Segoe UI",
+      "Color": "#FFFFFF",
+      "CornerRadius": 22
+    },
+    {
+      "Kind": "MusicTitle",
+      "X": 300,
+      "Y": 810,
+      "Size": 46,
+      "Alignment": "Center",
+      "Font": "Segoe UI",
+      "Color": "#FFFFFF",
+      "Width": 540,
+      "Weight": "Bold"
+    },
+    {
+      "Kind": "MusicArtist",
+      "X": 300,
+      "Y": 880,
+      "Size": 32,
+      "Alignment": "Center",
+      "Font": "Segoe UI",
+      "Color": "#D9CCFF",
+      "Width": 540
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "Name": "Sakura",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "sakura-v.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 250,
+      "Y": 579.3,
+      "Size": 138,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 250,
+      "Y": 745.7,
+      "Size": 25,
+      "Color": "#FFF1F4",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Value",
+      "X": 165,
+      "Y": 825.5,
+      "Size": 50,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFE08A"
+        },
+        {
+          "From": 85,
+          "Color": "#FF7A7A"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "X": 165,
+      "Y": 888.9,
+      "Size": 18,
+      "Color": "#FFC4D6",
+      "Font": "Segoe UI",
+      "Alignment": "Center",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 435,
+      "Y": 825.5,
+      "Size": 50,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 435,
+      "Y": 888.9,
+      "Size": 18,
+      "Color": "#FFC4D6",
+      "Font": "Segoe UI",
+      "Alignment": "Center",
+      "Text": "Uso da CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 165,
+      "Y": 921.5,
+      "Size": 50,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFE08A"
+        },
+        {
+          "From": 85,
+          "Color": "#FF7A7A"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "X": 165,
+      "Y": 984.9,
+      "Size": 18,
+      "Color": "#FFC4D6",
+      "Font": "Segoe UI",
+      "Alignment": "Center",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 435,
+      "Y": 921.5,
+      "Size": 50,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 435,
+      "Y": 984.9,
+      "Size": 18,
+      "Color": "#FFC4D6",
+      "Font": "Segoe UI",
+      "Alignment": "Center",
+      "Text": "Uso da GPU"
+    }
+  ]
+}

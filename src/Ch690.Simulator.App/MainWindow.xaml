@@ -1,0 +1,37 @@
+<Window x:Class="Ch690.Simulator.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="CH690 LCD - Simulador (sem acesso à tela real)"
+        Width="1100" Height="780" MinWidth="720" MinHeight="560"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Viewbox>
+            <Border Background="#202020" CornerRadius="12" Padding="16">
+                <Grid Width="1024" Height="600" Background="Black">
+                    <Image x:Name="Screen" Stretch="Fill" />
+                    <TextBlock x:Name="Logo" Text="LOGO" Visibility="Collapsed" Foreground="White" FontSize="120"
+                               HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    <Rectangle x:Name="Dimmer" Fill="Black" Opacity="0" />
+                </Grid>
+            </Border>
+        </Viewbox>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,12">
+            <ComboBox x:Name="Sources" Width="260" DisplayMemberPath="Name" VerticalAlignment="Center"
+                      AutomationProperties.Name="Fonte da imagem" />
+            <Button x:Name="ToggleButton" Content="Iniciar" Width="110" Margin="12,0,32,0" Click="OnToggleClicked" />
+            <TextBlock Text="Brilho" VerticalAlignment="Center" Margin="0,0,12,0" />
+            <Slider x:Name="BrightnessSlider" Width="200" Maximum="100" Value="100" IsSnapToTickEnabled="True"
+                    TickFrequency="1" VerticalAlignment="Center" IsEnabled="False"
+                    AutomationProperties.Name="Brilho" ValueChanged="OnBrightnessChanged" />
+        </StackPanel>
+
+        <TextBlock x:Name="Status" Grid.Row="2" HorizontalAlignment="Center" TextWrapping="Wrap" />
+    </Grid>
+</Window>

@@ -1,0 +1,156 @@
+{
+  "Name": "Oceano",
+  "Orientation": "Horizontal",
+  "Background": {
+    "Path": "oceano-h.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 512,
+      "Y": 8.6,
+      "Size": 180,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 512,
+      "Y": 248.8,
+      "Size": 30,
+      "Color": "#C6F4FF",
+      "Font": "Bahnschrift",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 205,
+      "Y": 313,
+      "Width": 250,
+      "Size": 250,
+      "Color": "#01122B",
+      "Opacity": 0.5,
+      "CornerRadius": 125.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 205,
+      "Y": 313,
+      "Size": 250,
+      "Color": "#6BE8FF",
+      "Thickness": 15,
+      "Maximum": 100,
+      "Metric": "CpuLoad"
+    },
+    {
+      "Kind": "Text",
+      "X": 330,
+      "Y": 365.7,
+      "Size": 28,
+      "Color": "#6BE8FF",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 330,
+      "Y": 407.6,
+      "Size": 75,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 330,
+      "Y": 490.7,
+      "Size": 28,
+      "Color": "#C6F4FF",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Box",
+      "X": 569,
+      "Y": 313,
+      "Width": 250,
+      "Size": 250,
+      "Color": "#01122B",
+      "Opacity": 0.5,
+      "CornerRadius": 125.0
+    },
+    {
+      "Kind": "Ring",
+      "X": 569,
+      "Y": 313,
+      "Size": 250,
+      "Color": "#FF9BE0",
+      "Thickness": 15,
+      "Maximum": 100,
+      "Metric": "GpuLoad"
+    },
+    {
+      "Kind": "Text",
+      "X": 694,
+      "Y": 365.7,
+      "Size": 28,
+      "Color": "#FF9BE0",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 694,
+      "Y": 407.6,
+      "Size": 75,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 694,
+      "Y": 490.7,
+      "Size": 28,
+      "Color": "#C6F4FF",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    }
+  ]
+}

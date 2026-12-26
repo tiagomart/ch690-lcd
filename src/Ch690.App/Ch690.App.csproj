@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Ch690.Audio\Ch690.Audio.csproj" />
+    <ProjectReference Include="..\Ch690.Protocol\Ch690.Protocol.csproj" />
+    <ProjectReference Include="..\Ch690.Imaging\Ch690.Imaging.csproj" />
+    <ProjectReference Include="..\Ch690.Programs\Ch690.Programs.csproj" />
+    <ProjectReference Include="..\Ch690.Sensors\Ch690.Sensors.csproj" />
+    <ProjectReference Include="..\Ch690.Usb\Ch690.Usb.csproj" />
+    <ProjectReference Include="..\Ch690.Video\Ch690.Video.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="icon.ico" />
+    <Content Include="stickers\**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="themes\**" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Windows Forms is only used for the tray icon; its names would clash with the WPF ones. -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+  </PropertyGroup>
+</Project>

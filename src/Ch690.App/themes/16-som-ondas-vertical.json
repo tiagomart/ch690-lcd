@@ -1,0 +1,126 @@
+{
+  "Name": "Ondas",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "ondas-v.jpg",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Sound",
+      "SoundStyle": "Wave",
+      "X": 300,
+      "Y": 370,
+      "Width": 590,
+      "Size": 380,
+      "Color": "#22D3EE",
+      "EndColor": "#E879F9",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 31.3,
+      "Size": 190,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 263.1,
+      "Size": 30,
+      "Color": "#B9C7EE",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "MusicTitle",
+      "X": 300,
+      "Y": 808.2,
+      "Size": 38,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "MusicArtist",
+      "X": 300,
+      "Y": 859.2,
+      "Size": 28,
+      "Color": "#B9C7EE",
+      "Font": "Segoe UI",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "Text",
+      "X": 40,
+      "Y": 951.7,
+      "Size": 25,
+      "Color": "#B9C7EE",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 100,
+      "Y": 940.8,
+      "Size": 40,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 500,
+      "Y": 940.8,
+      "Size": 40,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "X": 560,
+      "Y": 951.7,
+      "Size": 25,
+      "Color": "#B9C7EE",
+      "Font": "Segoe UI",
+      "Alignment": "Right",
+      "Text": "GPU"
+    }
+  ]
+}

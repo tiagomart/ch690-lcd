@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Ch690.Protocol\Ch690.Protocol.csproj" />
+  </ItemGroup>
+</Project>

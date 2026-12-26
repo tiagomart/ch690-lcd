@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CH690 LCD",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/Ch690.App/bin/Debug/net11.0-windows10.0.19041.0/Ch690.App.dll",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Simulador",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/Ch690.Simulator.App/bin/Debug/net11.0-windows/Ch690.Simulator.App.dll",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

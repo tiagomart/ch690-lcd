@@ -1,0 +1,147 @@
+{
+  "Name": "Nebulosa",
+  "Orientation": "Horizontal",
+  "Background": {
+    "Path": "nebulosa.jpg",
+    "Darkness": 0.12
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 512,
+      "Y": 3.3,
+      "Size": 190,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 512,
+      "Y": 244.6,
+      "Size": 32,
+      "Color": "#DCEBFF",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 0,
+      "Y": 420,
+      "Width": 1024,
+      "Size": 180,
+      "Color": "#0A0508",
+      "Opacity": 0.55,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "X": 56,
+      "Y": 440.1,
+      "Size": 30,
+      "Color": "#FFB37A",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 56,
+      "Y": 467.4,
+      "Size": 72,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 480,
+      "Y": 440.1,
+      "Size": 30,
+      "Color": "#DCEBFF",
+      "Font": "Segoe UI",
+      "Alignment": "Right",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Graph",
+      "X": 226,
+      "Y": 488,
+      "Width": 254,
+      "Size": 66,
+      "Color": "#7FB8FF",
+      "Maximum": 100,
+      "Metric": "CpuLoad"
+    },
+    {
+      "Kind": "Text",
+      "X": 544,
+      "Y": 440.1,
+      "Size": 30,
+      "Color": "#FFB37A",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Left",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 544,
+      "Y": 467.4,
+      "Size": 72,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Left",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 968,
+      "Y": 440.1,
+      "Size": 30,
+      "Color": "#DCEBFF",
+      "Font": "Segoe UI",
+      "Alignment": "Right",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Graph",
+      "X": 714,
+      "Y": 488,
+      "Width": 254,
+      "Size": 66,
+      "Color": "#7FB8FF",
+      "Maximum": 100,
+      "Metric": "GpuLoad"
+    }
+  ]
+}

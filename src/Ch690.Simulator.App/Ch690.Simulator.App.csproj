@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Ch690.Protocol\Ch690.Protocol.csproj" />
+    <ProjectReference Include="..\Ch690.Imaging\Ch690.Imaging.csproj" />
+    <ProjectReference Include="..\Ch690.Simulator\Ch690.Simulator.csproj" />
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+</Project>

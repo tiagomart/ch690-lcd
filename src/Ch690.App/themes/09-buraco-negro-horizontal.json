@@ -1,0 +1,140 @@
+{
+  "Name": "Buraco negro",
+  "Orientation": "Horizontal",
+  "Background": {
+    "Path": "buraco-negro-h.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 52,
+      "Y": 5.9,
+      "Size": 170,
+      "Color": "#FFF3E6",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Left"
+    },
+    {
+      "Kind": "Date",
+      "X": 62,
+      "Y": 226.1,
+      "Size": 30,
+      "Color": "#E8A878",
+      "Font": "Segoe UI",
+      "Alignment": "Left"
+    },
+    {
+      "Kind": "Text",
+      "X": 62,
+      "Y": 398.3,
+      "Size": 30,
+      "Color": "#FF9B54",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 62,
+      "Y": 438.7,
+      "Size": 84,
+      "Color": "#FFF3E6",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFC247"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C3B"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 209,
+      "Y": 464.6,
+      "Size": 30,
+      "Color": "#E9D3C2",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Value",
+      "X": 209,
+      "Y": 501.6,
+      "Size": 30,
+      "Color": "#E9D3C2",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Metric": "CpuPower",
+      "Maximum": 150
+    },
+    {
+      "Kind": "Text",
+      "X": 330,
+      "Y": 398.3,
+      "Size": 30,
+      "Color": "#FF9B54",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Left",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 330,
+      "Y": 438.7,
+      "Size": 84,
+      "Color": "#FFF3E6",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Left",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFC247"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C3B"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 477,
+      "Y": 464.6,
+      "Size": 30,
+      "Color": "#E9D3C2",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Value",
+      "X": 477,
+      "Y": 501.6,
+      "Size": 30,
+      "Color": "#E9D3C2",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Metric": "GpuPower",
+      "Maximum": 400
+    }
+  ]
+}

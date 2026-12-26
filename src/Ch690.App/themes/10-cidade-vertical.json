@@ -1,0 +1,222 @@
+{
+  "Name": "Cidade neon",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "cidade-v.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 66.6,
+      "Size": 190,
+      "Color": "#F6F0FF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 261.8,
+      "Size": 30,
+      "Color": "#7DF3FF",
+      "Font": "Bahnschrift",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 664,
+      "Width": 504,
+      "Size": 150,
+      "Color": "#090414",
+      "Opacity": 0.74,
+      "CornerRadius": 14
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 682,
+      "Width": 5,
+      "Size": 114,
+      "Color": "#00E5FF",
+      "Opacity": 1,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "X": 74,
+      "Y": 687.5,
+      "Size": 24,
+      "Color": "#00E5FF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 74,
+      "Y": 723.5,
+      "Size": 74,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 528,
+      "Y": 687.5,
+      "Size": 24,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Bar",
+      "X": 300,
+      "Y": 724,
+      "Width": 228,
+      "Size": 10,
+      "Color": "#00E5FF",
+      "Maximum": 100,
+      "Metric": "CpuLoad"
+    },
+    {
+      "Kind": "Value",
+      "X": 528,
+      "Y": 748.3,
+      "Size": 22,
+      "Color": "#C9BDE6",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Metric": "CpuClock",
+      "Maximum": 6
+    },
+    {
+      "Kind": "Value",
+      "X": 528,
+      "Y": 778.3,
+      "Size": 22,
+      "Color": "#C9BDE6",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Metric": "CpuPower",
+      "Maximum": 150
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 834,
+      "Width": 504,
+      "Size": 150,
+      "Color": "#090414",
+      "Opacity": 0.74,
+      "CornerRadius": 14
+    },
+    {
+      "Kind": "Box",
+      "X": 48,
+      "Y": 852,
+      "Width": 5,
+      "Size": 114,
+      "Color": "#FF2FB3",
+      "Opacity": 1,
+      "CornerRadius": 0
+    },
+    {
+      "Kind": "Text",
+      "X": 74,
+      "Y": 857.5,
+      "Size": 24,
+      "Color": "#FF2FB3",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 74,
+      "Y": 893.5,
+      "Size": 74,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 528,
+      "Y": 857.5,
+      "Size": 24,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Bar",
+      "X": 300,
+      "Y": 894,
+      "Width": 228,
+      "Size": 10,
+      "Color": "#FF2FB3",
+      "Maximum": 100,
+      "Metric": "GpuLoad"
+    },
+    {
+      "Kind": "Value",
+      "X": 528,
+      "Y": 918.3,
+      "Size": 22,
+      "Color": "#C9BDE6",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Metric": "GpuClock",
+      "Maximum": 3
+    },
+    {
+      "Kind": "Value",
+      "X": 528,
+      "Y": 948.3,
+      "Size": 22,
+      "Color": "#C9BDE6",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Metric": "GpuPower",
+      "Maximum": 400
+    }
+  ]
+}

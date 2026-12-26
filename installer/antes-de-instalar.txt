@@ -1,0 +1,9 @@
+﻿O CH690 LCD controla a tela do gabinete DeepCool CH690. É um projeto independente, sem ligação com a DeepCool.
+
+Além do programa, serão instalados:
+
+- Um serviço do Windows, "Sensores do CH690 LCD". Ele lê a temperatura, o uso, a frequência e o consumo da CPU e da placa de vídeo. Só lê os sensores enquanto o programa está aberto, não usa a internet e não aceita comandos.
+
+- O PawnIO 2.2.0, um driver de código aberto que permite ler os sensores da CPU. Se você já tiver esta versão ou uma mais nova, nada muda. Ele continua instalado se você remover o CH690 LCD, porque outros programas podem usá-lo; para removê-lo, use os Aplicativos instalados do Windows.
+
+O programa da DeepCool pode continuar instalado, mas os dois não usam a tela ao mesmo tempo: feche o da DeepCool para usar este.

@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ch690.App/Ch690.App.csproj" />
+    <Project Path="src/Ch690.Audio/Ch690.Audio.csproj" />
+    <Project Path="src/Ch690.HardwareCheck/Ch690.HardwareCheck.csproj" />
+    <Project Path="src/Ch690.Imaging/Ch690.Imaging.csproj" />
+    <Project Path="src/Ch690.Programs/Ch690.Programs.csproj" />
+    <Project Path="src/Ch690.Protocol/Ch690.Protocol.csproj" />
+    <Project Path="src/Ch690.SensorReader/Ch690.SensorReader.csproj" />
+    <Project Path="src/Ch690.Sensors/Ch690.Sensors.csproj" />
+    <Project Path="src/Ch690.Simulator.App/Ch690.Simulator.App.csproj" />
+    <Project Path="src/Ch690.Simulator/Ch690.Simulator.csproj" />
+    <Project Path="src/Ch690.Usb/Ch690.Usb.csproj" />
+    <Project Path="src/Ch690.Video/Ch690.Video.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ch690.Tests/Ch690.Tests.csproj" />
+  </Folder>
+</Solution>

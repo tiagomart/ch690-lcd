@@ -1,0 +1,126 @@
+{
+  "Name": "Equalizador",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "equalizador-v.jpg",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Sound",
+      "SoundStyle": "Bars",
+      "X": 300,
+      "Y": 330,
+      "Width": 560,
+      "Size": 514,
+      "Color": "#19D3FF",
+      "EndColor": "#F4FFFF",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 55.4,
+      "Size": 170,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 224.8,
+      "Size": 30,
+      "Color": "#FFD3E6",
+      "Font": "Bahnschrift",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "MusicTitle",
+      "X": 300,
+      "Y": 852.2,
+      "Size": 36,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "MusicArtist",
+      "X": 300,
+      "Y": 897.5,
+      "Size": 27,
+      "Color": "#FFB3D4",
+      "Font": "Bahnschrift",
+      "Alignment": "Center",
+      "Width": 540
+    },
+    {
+      "Kind": "Text",
+      "X": 40,
+      "Y": 964.0,
+      "Size": 25,
+      "Color": "#FFB3D4",
+      "Font": "Bahnschrift",
+      "Alignment": "Left",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 100,
+      "Y": 957.4,
+      "Size": 40,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 500,
+      "Y": 957.4,
+      "Size": 40,
+      "Color": "#FFFFFF",
+      "Font": "Bahnschrift",
+      "Weight": "Bold",
+      "Alignment": "Right",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 70,
+          "Color": "#FFD166"
+        },
+        {
+          "From": 85,
+          "Color": "#FF5C5C"
+        }
+      ]
+    },
+    {
+      "Kind": "Text",
+      "X": 560,
+      "Y": 964.0,
+      "Size": 25,
+      "Color": "#FFB3D4",
+      "Font": "Bahnschrift",
+      "Alignment": "Right",
+      "Text": "GPU"
+    }
+  ]
+}

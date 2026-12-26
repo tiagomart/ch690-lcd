@@ -1,0 +1,129 @@
+{
+  "Name": "Natal",
+  "Orientation": "Vertical",
+  "Background": {
+    "Path": "natal-v.mp4",
+    "Color": "#000000",
+    "Darkness": 0
+  },
+  "Elements": [
+    {
+      "Kind": "Text",
+      "X": 300,
+      "Y": 70.0,
+      "Size": 52,
+      "Color": "#FFD98A",
+      "Font": "Segoe UI",
+      "Weight": "Light",
+      "Alignment": "Center",
+      "Text": "Feliz Natal"
+    },
+    {
+      "Kind": "Time",
+      "X": 300,
+      "Y": 118.5,
+      "Size": 180,
+      "Color": "#FFFFFF",
+      "Font": "Segoe UI",
+      "Weight": "Bold",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Date",
+      "X": 300,
+      "Y": 358.1,
+      "Size": 30,
+      "Color": "#DCE9FF",
+      "Font": "Segoe UI",
+      "Alignment": "Center"
+    },
+    {
+      "Kind": "Text",
+      "X": 108,
+      "Y": 966.0,
+      "Size": 26,
+      "Color": "#B3262E",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Right",
+      "Text": "CPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 126,
+      "Y": 952.9,
+      "Size": 44,
+      "Color": "#123A2A",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Left",
+      "Metric": "CpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 75,
+          "Color": "#C8501E"
+        },
+        {
+          "From": 85,
+          "Color": "#D3122A"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 208,
+      "Y": 966.0,
+      "Size": 26,
+      "Color": "#3C5A78",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Metric": "CpuLoad",
+      "Maximum": 100
+    },
+    {
+      "Kind": "Text",
+      "X": 383,
+      "Y": 966.0,
+      "Size": 26,
+      "Color": "#B3262E",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Right",
+      "Text": "GPU"
+    },
+    {
+      "Kind": "Value",
+      "X": 401,
+      "Y": 952.9,
+      "Size": 44,
+      "Color": "#123A2A",
+      "Font": "Segoe UI",
+      "Weight": "SemiBold",
+      "Alignment": "Left",
+      "Metric": "GpuTemperature",
+      "Maximum": 100,
+      "ColorSteps": [
+        {
+          "From": 75,
+          "Color": "#C8501E"
+        },
+        {
+          "From": 85,
+          "Color": "#D3122A"
+        }
+      ]
+    },
+    {
+      "Kind": "Value",
+      "X": 483,
+      "Y": 966.0,
+      "Size": 26,
+      "Color": "#3C5A78",
+      "Font": "Segoe UI",
+      "Alignment": "Left",
+      "Metric": "GpuLoad",
+      "Maximum": 100
+    }
+  ]
+}

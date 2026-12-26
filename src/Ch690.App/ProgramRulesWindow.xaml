@@ -1,0 +1,27 @@
+<Window x:Class="Ch690.App.ProgramRulesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Trocar de layout sozinho" Icon="icon.ico"
+        Width="620" Height="520" MinWidth="480" MinHeight="320"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <DockPanel Margin="20">
+        <TextBlock DockPanel.Dock="Top" TextWrapping="Wrap" Margin="0,0,0,16"
+                   Text="Enquanto um destes programas estiver aberto, a tela mostra o layout escolhido. Quando ele fecha, volta o layout de antes." />
+        <DockPanel DockPanel.Dock="Bottom" Margin="0,20,0,0">
+            <ComboBox x:Name="LockedLayoutBox" DockPanel.Dock="Right" Width="240" DisplayMemberPath="Name"
+                      AutomationProperties.Name="Layout com o Windows bloqueado" SelectionChanged="OnLockedLayoutChosen" />
+            <TextBlock Text="Com o Windows bloqueado, mostrar" VerticalAlignment="Center" />
+        </DockPanel>
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,16,0,0">
+            <Button x:Name="AddOpenButton" Content="Adicionar programa aberto" Click="OnAddOpenClicked" />
+            <Button Content="Escolher arquivo…" Margin="6,0,0,0" Click="OnAddFileClicked" />
+        </StackPanel>
+        <Grid>
+            <TextBlock x:Name="EmptyText" Text="Nenhum programa adicionado." Opacity="0.7" HorizontalAlignment="Center"
+                       VerticalAlignment="Center" />
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel x:Name="Rows" />
+            </ScrollViewer>
+        </Grid>
+    </DockPanel>
+</Window>
